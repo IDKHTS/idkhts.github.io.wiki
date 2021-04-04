@@ -14,3 +14,5 @@
 部署：`hexo deploy`也即把文章推到GitHub上，GithubPage显示    
 清除缓存：`hexo clean`也即把之前编译后的文章文件删除，常用  
 
+
+图床：https://imgur.com/
